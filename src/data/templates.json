@@ -1,0 +1,1575 @@
+{
+  "templates": {
+    "premium": {
+      "name": "Premium",
+      "description": "Luxe noir et or - Haute gamme",
+      "thumbnail": "linear-gradient(135deg, #0f0f12 0%, #1a1a1f 100%)",
+      "elements": [
+        {
+          "type": "rect",
+          "role": "background",
+          "props": {
+            "left": 0,
+            "top": 0,
+            "width": 1,
+            "height": 1,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 1 },
+              "colorStops": [
+                { "offset": 0, "color": "#0a0a0c" },
+                { "offset": 0.5, "color": "#12121a" },
+                { "offset": 1, "color": "#0f0f12" }
+              ]
+            },
+            "selectable": true,
+            "evented": true,
+            "name": "background"
+          }
+        },
+        {
+          "type": "rect",
+          "role": "placeholder",
+          "props": {
+            "left": 0.025,
+            "top": 0.04,
+            "width": 0.52,
+            "height": 0.92,
+            "fill": "rgba(255, 255, 255, 0.02)",
+            "stroke": "rgba(212, 175, 125, 0.5)",
+            "strokeWidth": 2,
+            "strokeDashArray": [12, 8],
+            "rx": 16,
+            "ry": 16
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.56,
+            "top": 0.04,
+            "width": 0.415,
+            "height": 0.92,
+            "fill": "rgba(255, 255, 255, 0.02)",
+            "rx": 16,
+            "ry": 16
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.59,
+            "top": 0.1,
+            "width": 0.06,
+            "height": 0.005,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 0 },
+              "colorStops": [
+                { "offset": 0, "color": "#d4af7d" },
+                { "offset": 1, "color": "#f4d9a0" }
+              ]
+            }
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.59,
+            "top": 0.14,
+            "width": 0.36,
+            "text": "COLLECTION PRESTIGE",
+            "fontSize": 10,
+            "fontFamily": "Space Grotesk",
+            "fill": "#d4af7d",
+            "fontWeight": 600,
+            "charSpacing": 200
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.59,
+            "top": 0.2,
+            "width": 0.36,
+            "text": "Appartement\nd'exception",
+            "fontSize": 42,
+            "fontFamily": "Playfair Display",
+            "fill": "#ffffff",
+            "fontWeight": 600,
+            "lineHeight": 1.1
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.59,
+            "top": 0.42,
+            "width": 0.08,
+            "height": 0.002,
+            "fill": "rgba(212, 175, 125, 0.5)"
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.59,
+            "top": 0.46,
+            "width": 0.36,
+            "text": "Paris 16e - Trocadero",
+            "fontSize": 15,
+            "fontFamily": "Space Grotesk",
+            "fill": "#d4af7d",
+            "fontWeight": 500
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.59,
+            "top": 0.54,
+            "width": 0.36,
+            "text": "4 pieces  ·  127 m2\nBalcon  ·  Parking\nCave  ·  Gardien 24h",
+            "fontSize": 14,
+            "fontFamily": "Space Grotesk",
+            "fill": "rgba(255, 255, 255, 0.65)",
+            "lineHeight": 1.7
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.59,
+            "top": 0.75,
+            "width": 0.36,
+            "height": 0.14,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 1 },
+              "colorStops": [
+                { "offset": 0, "color": "#d4af7d" },
+                { "offset": 1, "color": "#c8a060" }
+              ]
+            },
+            "rx": 12,
+            "ry": 12
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.59,
+            "top": 0.785,
+            "width": 0.36,
+            "text": "1 890 000 EUR",
+            "fontSize": 24,
+            "fontFamily": "Space Grotesk",
+            "fill": "#0f0f12",
+            "fontWeight": 700,
+            "textAlign": "center"
+          }
+        }
+      ],
+      "bgColor": "#0f0f12"
+    },
+    "minimal": {
+      "name": "Minimal",
+      "description": "Elegance epuree et moderne",
+      "thumbnail": "linear-gradient(135deg, #fafafa 0%, #f0f0f0 100%)",
+      "elements": [
+        {
+          "type": "rect",
+          "role": "background",
+          "props": {
+            "left": 0,
+            "top": 0,
+            "width": 1,
+            "height": 1,
+            "fill": "#fafafa",
+            "selectable": true,
+            "evented": true,
+            "name": "background"
+          }
+        },
+        {
+          "type": "rect",
+          "role": "placeholder",
+          "props": {
+            "left": 0.52,
+            "top": 0.06,
+            "width": 0.44,
+            "height": 0.88,
+            "fill": "#f5f5f5",
+            "stroke": "#e8e8e8",
+            "strokeWidth": 1,
+            "strokeDashArray": [8, 6],
+            "rx": 8,
+            "ry": 8
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.05,
+            "top": 0.12,
+            "width": 0.035,
+            "height": 0.004,
+            "fill": "#1a1a1a"
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.05,
+            "top": 0.16,
+            "width": 0.42,
+            "text": "A VENDRE",
+            "fontSize": 11,
+            "fontFamily": "Space Grotesk",
+            "fill": "#888888",
+            "fontWeight": 600,
+            "charSpacing": 150
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.05,
+            "top": 0.22,
+            "width": 0.44,
+            "text": "Studio design\ncoeur de ville",
+            "fontSize": 38,
+            "fontFamily": "Playfair Display",
+            "fill": "#1a1a1a",
+            "fontWeight": 600,
+            "lineHeight": 1.15
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.05,
+            "top": 0.45,
+            "width": 0.025,
+            "height": 0.002,
+            "fill": "#1a1a1a"
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.05,
+            "top": 0.48,
+            "width": 0.42,
+            "text": "Lyon 6e - Foch",
+            "fontSize": 13,
+            "fontFamily": "Space Grotesk",
+            "fill": "#666666",
+            "fontWeight": 500
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.05,
+            "top": 0.54,
+            "width": 0.42,
+            "text": "1 piece  ·  32 m2\nRefait a neuf  ·  6e etage\nLumineux  ·  Calme",
+            "fontSize": 13,
+            "fontFamily": "Space Grotesk",
+            "fill": "#888888",
+            "lineHeight": 1.6
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.05,
+            "top": 0.74,
+            "width": 0.42,
+            "text": "198 000 EUR",
+            "fontSize": 32,
+            "fontFamily": "Space Grotesk",
+            "fill": "#1a1a1a",
+            "fontWeight": 700
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.05,
+            "top": 0.86,
+            "width": 0.42,
+            "text": "Decouvrir ce bien",
+            "fontSize": 13,
+            "fontFamily": "Space Grotesk",
+            "fill": "#1a1a1a",
+            "fontWeight": 500,
+            "underline": true
+          }
+        }
+      ],
+      "bgColor": "#fafafa"
+    },
+    "vitrine": {
+      "name": "Vitrine",
+      "description": "Impact visuel - Bleu profond",
+      "thumbnail": "linear-gradient(135deg, #1e3a5f 0%, #0d1b2a 100%)",
+      "elements": [
+        {
+          "type": "rect",
+          "role": "background",
+          "props": {
+            "left": 0,
+            "top": 0,
+            "width": 1,
+            "height": 1,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 1 },
+              "colorStops": [
+                { "offset": 0, "color": "#1e3a5f" },
+                { "offset": 0.6, "color": "#152d4a" },
+                { "offset": 1, "color": "#0d1b2a" }
+              ]
+            },
+            "selectable": true,
+            "evented": true,
+            "name": "background"
+          }
+        },
+        {
+          "type": "circle",
+          "props": {
+            "left": 0.7,
+            "top": -0.15,
+            "radius": 0.25,
+            "fill": "rgba(232, 184, 109, 0.06)"
+          }
+        },
+        {
+          "type": "circle",
+          "props": {
+            "left": -0.1,
+            "top": 0.7,
+            "radius": 0.2,
+            "fill": "rgba(232, 184, 109, 0.04)"
+          }
+        },
+        {
+          "type": "rect",
+          "role": "placeholder",
+          "props": {
+            "left": 0.48,
+            "top": 0.06,
+            "width": 0.48,
+            "height": 0.88,
+            "fill": "rgba(255, 255, 255, 0.04)",
+            "stroke": "rgba(255, 255, 255, 0.15)",
+            "strokeWidth": 1,
+            "strokeDashArray": [10, 6],
+            "rx": 20,
+            "ry": 20
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.04,
+            "top": 0.08,
+            "width": 0.18,
+            "height": 0.055,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 0 },
+              "colorStops": [
+                { "offset": 0, "color": "#e8b86d" },
+                { "offset": 1, "color": "#f4d9a0" }
+              ]
+            },
+            "rx": 25,
+            "ry": 25
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.095,
+            "width": 0.18,
+            "text": "EXCLUSIVITE",
+            "fontSize": 10,
+            "fontFamily": "Space Grotesk",
+            "fill": "#0d1b2a",
+            "fontWeight": 700,
+            "textAlign": "center",
+            "charSpacing": 100
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.2,
+            "width": 0.42,
+            "text": "Maison familiale\njardin arbore",
+            "fontSize": 38,
+            "fontFamily": "Playfair Display",
+            "fill": "#ffffff",
+            "fontWeight": 600,
+            "lineHeight": 1.12
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.04,
+            "top": 0.44,
+            "width": 0.06,
+            "height": 0.003,
+            "fill": "#e8b86d"
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.48,
+            "width": 0.4,
+            "text": "Bordeaux - Cauderan",
+            "fontSize": 14,
+            "fontFamily": "Space Grotesk",
+            "fill": "#e8b86d",
+            "fontWeight": 500
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.54,
+            "width": 0.4,
+            "text": "5 pieces  ·  165 m2\nJardin 400 m2  ·  Garage double\nPiscine chauffee",
+            "fontSize": 13,
+            "fontFamily": "Space Grotesk",
+            "fill": "rgba(255, 255, 255, 0.7)",
+            "lineHeight": 1.6
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.04,
+            "top": 0.74,
+            "width": 0.32,
+            "height": 0.12,
+            "fill": "#ffffff",
+            "rx": 10,
+            "ry": 10
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.775,
+            "width": 0.32,
+            "text": "685 000 EUR",
+            "fontSize": 22,
+            "fontFamily": "Space Grotesk",
+            "fill": "#0d1b2a",
+            "fontWeight": 700,
+            "textAlign": "center"
+          }
+        }
+      ],
+      "bgColor": "#1e3a5f"
+    },
+    "prestige": {
+      "name": "Prestige",
+      "description": "Ultra luxe - Or et noir",
+      "thumbnail": "linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%)",
+      "elements": [
+        {
+          "type": "rect",
+          "role": "background",
+          "props": {
+            "left": 0,
+            "top": 0,
+            "width": 1,
+            "height": 1,
+            "fill": "#000000",
+            "selectable": true,
+            "evented": true,
+            "name": "background"
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0,
+            "top": 0,
+            "width": 0.008,
+            "height": 1,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 0, "y2": 1 },
+              "colorStops": [
+                { "offset": 0, "color": "#c8aa6e" },
+                { "offset": 0.5, "color": "#d4bc84" },
+                { "offset": 1, "color": "#c8aa6e" }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.03,
+            "top": 0.04,
+            "width": 0.94,
+            "height": 0.001,
+            "fill": "rgba(200, 170, 110, 0.25)"
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.03,
+            "top": 0.95,
+            "width": 0.94,
+            "height": 0.001,
+            "fill": "rgba(200, 170, 110, 0.25)"
+          }
+        },
+        {
+          "type": "rect",
+          "role": "placeholder",
+          "props": {
+            "left": 0.03,
+            "top": 0.1,
+            "width": 0.52,
+            "height": 0.8,
+            "fill": "rgba(255, 255, 255, 0.02)",
+            "stroke": "#c8aa6e",
+            "strokeWidth": 2,
+            "strokeDashArray": [14, 10],
+            "rx": 4,
+            "ry": 4
+          }
+        },
+        {
+          "type": "polygon",
+          "props": {
+            "left": 0.575,
+            "top": 0.08,
+            "points": [
+              { "x": 25, "y": 0 },
+              { "x": 50, "y": 25 },
+              { "x": 25, "y": 50 },
+              { "x": 0, "y": 25 }
+            ],
+            "fill": "#c8aa6e",
+            "scale": 1.2
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.58,
+            "top": 0.18,
+            "width": 0.38,
+            "text": "COLLECTION PRESTIGE",
+            "fontSize": 9,
+            "fontFamily": "Space Grotesk",
+            "fill": "#c8aa6e",
+            "fontWeight": 600,
+            "charSpacing": 250
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.58,
+            "top": 0.25,
+            "width": 0.38,
+            "text": "Villa d'architecte\nvue panoramique",
+            "fontSize": 36,
+            "fontFamily": "Playfair Display",
+            "fill": "#ffffff",
+            "fontWeight": 600,
+            "lineHeight": 1.12
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.58,
+            "top": 0.45,
+            "width": 0.1,
+            "height": 0.002,
+            "fill": "#c8aa6e"
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.58,
+            "top": 0.48,
+            "width": 0.38,
+            "text": "Cannes - La Californie",
+            "fontSize": 13,
+            "fontFamily": "Space Grotesk",
+            "fill": "#c8aa6e",
+            "fontWeight": 500
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.58,
+            "top": 0.54,
+            "width": 0.38,
+            "text": "6 suites  ·  450 m2\nPiscine a debordement\nVue mer exceptionnelle\nPersonnel de maison",
+            "fontSize": 12,
+            "fontFamily": "Space Grotesk",
+            "fill": "rgba(255, 255, 255, 0.65)",
+            "lineHeight": 1.65
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.58,
+            "top": 0.76,
+            "width": 0.38,
+            "height": 0.12,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 0 },
+              "colorStops": [
+                { "offset": 0, "color": "#c8aa6e" },
+                { "offset": 0.5, "color": "#d4bc84" },
+                { "offset": 1, "color": "#c8aa6e" }
+              ]
+            },
+            "rx": 6,
+            "ry": 6
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.58,
+            "top": 0.795,
+            "width": 0.38,
+            "text": "4 500 000 EUR",
+            "fontSize": 22,
+            "fontFamily": "Space Grotesk",
+            "fill": "#000000",
+            "fontWeight": 700,
+            "textAlign": "center"
+          }
+        }
+      ],
+      "bgColor": "#000000"
+    },
+    "estimation": {
+      "name": "Estimation",
+      "description": "Call-to-action dynamique",
+      "thumbnail": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "elements": [
+        {
+          "type": "rect",
+          "role": "background",
+          "props": {
+            "left": 0,
+            "top": 0,
+            "width": 1,
+            "height": 1,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 1 },
+              "colorStops": [
+                { "offset": 0, "color": "#6366f1" },
+                { "offset": 0.5, "color": "#8b5cf6" },
+                { "offset": 1, "color": "#a855f7" }
+              ]
+            },
+            "selectable": true,
+            "evented": true,
+            "name": "background"
+          }
+        },
+        {
+          "type": "circle",
+          "props": {
+            "left": 0.6,
+            "top": -0.25,
+            "radius": 0.4,
+            "fill": "rgba(255, 255, 255, 0.06)"
+          }
+        },
+        {
+          "type": "circle",
+          "props": {
+            "left": 0.7,
+            "top": 0.5,
+            "radius": 0.35,
+            "fill": "rgba(255, 255, 255, 0.04)"
+          }
+        },
+        {
+          "type": "circle",
+          "props": {
+            "left": -0.1,
+            "top": 0.6,
+            "radius": 0.25,
+            "fill": "rgba(255, 255, 255, 0.05)"
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.05,
+            "top": 0.12,
+            "width": 0.5,
+            "text": "ESTIMATION GRATUITE",
+            "fontSize": 11,
+            "fontFamily": "Space Grotesk",
+            "fill": "rgba(255, 255, 255, 0.85)",
+            "fontWeight": 600,
+            "charSpacing": 150
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.05,
+            "top": 0.2,
+            "width": 0.6,
+            "text": "Combien vaut\nvotre bien ?",
+            "fontSize": 52,
+            "fontFamily": "Playfair Display",
+            "fill": "#ffffff",
+            "fontWeight": 600,
+            "lineHeight": 1.05
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.05,
+            "top": 0.48,
+            "width": 0.08,
+            "height": 0.004,
+            "fill": "rgba(255, 255, 255, 0.5)"
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.05,
+            "top": 0.52,
+            "width": 0.55,
+            "text": "Obtenez une estimation precise\nen moins de 24h, sans engagement.",
+            "fontSize": 16,
+            "fontFamily": "Space Grotesk",
+            "fill": "rgba(255, 255, 255, 0.9)",
+            "lineHeight": 1.5
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.05,
+            "top": 0.72,
+            "width": 0.42,
+            "height": 0.13,
+            "fill": "#ffffff",
+            "rx": 60,
+            "ry": 60
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.05,
+            "top": 0.755,
+            "width": 0.42,
+            "text": "Estimer mon bien",
+            "fontSize": 16,
+            "fontFamily": "Space Grotesk",
+            "fill": "#6366f1",
+            "fontWeight": 700,
+            "textAlign": "center"
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.05,
+            "top": 0.89,
+            "width": 0.5,
+            "text": "+10 000 estimations realisees",
+            "fontSize": 12,
+            "fontFamily": "Space Grotesk",
+            "fill": "rgba(255, 255, 255, 0.6)"
+          }
+        }
+      ],
+      "bgColor": "#6366f1"
+    },
+    "urban": {
+      "name": "Urban",
+      "description": "Moderne et audacieux",
+      "thumbnail": "linear-gradient(135deg, #0f172a 0%, #1e293b 100%)",
+      "elements": [
+        {
+          "type": "rect",
+          "role": "background",
+          "props": {
+            "left": 0,
+            "top": 0,
+            "width": 1,
+            "height": 1,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 1 },
+              "colorStops": [
+                { "offset": 0, "color": "#0f172a" },
+                { "offset": 1, "color": "#1e293b" }
+              ]
+            },
+            "selectable": true,
+            "evented": true,
+            "name": "background"
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0,
+            "top": 0.85,
+            "width": 1,
+            "height": 0.15,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 0 },
+              "colorStops": [
+                { "offset": 0, "color": "#f97316" },
+                { "offset": 0.5, "color": "#fb923c" },
+                { "offset": 1, "color": "#f97316" }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rect",
+          "role": "placeholder",
+          "props": {
+            "left": 0.5,
+            "top": 0.06,
+            "width": 0.46,
+            "height": 0.74,
+            "fill": "rgba(255, 255, 255, 0.03)",
+            "stroke": "rgba(255, 255, 255, 0.12)",
+            "strokeWidth": 1,
+            "strokeDashArray": [8, 6],
+            "rx": 16,
+            "ry": 16
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.04,
+            "top": 0.06,
+            "width": 0.14,
+            "height": 0.045,
+            "fill": "#f97316",
+            "rx": 4,
+            "ry": 4
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.07,
+            "width": 0.14,
+            "text": "NOUVEAU",
+            "fontSize": 10,
+            "fontFamily": "Space Grotesk",
+            "fill": "#ffffff",
+            "fontWeight": 700,
+            "textAlign": "center"
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.16,
+            "width": 0.44,
+            "text": "Loft industriel\nquartier branche",
+            "fontSize": 40,
+            "fontFamily": "Playfair Display",
+            "fill": "#ffffff",
+            "fontWeight": 600,
+            "lineHeight": 1.1
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.4,
+            "width": 0.44,
+            "text": "Marseille - Le Panier",
+            "fontSize": 14,
+            "fontFamily": "Space Grotesk",
+            "fill": "#f97316",
+            "fontWeight": 500
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.47,
+            "width": 0.44,
+            "text": "3 pieces  ·  95 m2\nHauteur sous plafond 4m\nTerrasse 30 m2",
+            "fontSize": 13,
+            "fontFamily": "Space Grotesk",
+            "fill": "rgba(255, 255, 255, 0.7)",
+            "lineHeight": 1.6
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.04,
+            "top": 0.66,
+            "width": 0.28,
+            "height": 0.1,
+            "fill": "#ffffff",
+            "rx": 8,
+            "ry": 8
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.685,
+            "width": 0.28,
+            "text": "425 000 EUR",
+            "fontSize": 20,
+            "fontFamily": "Space Grotesk",
+            "fill": "#0f172a",
+            "fontWeight": 700,
+            "textAlign": "center"
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.87,
+            "width": 0.92,
+            "text": "Contactez-nous : 04 91 00 00 00",
+            "fontSize": 14,
+            "fontFamily": "Space Grotesk",
+            "fill": "#ffffff",
+            "fontWeight": 600,
+            "textAlign": "center"
+          }
+        }
+      ],
+      "bgColor": "#0f172a"
+    },
+    "nature": {
+      "name": "Nature",
+      "description": "Zen et organique",
+      "thumbnail": "linear-gradient(135deg, #134e4a 0%, #0f766e 100%)",
+      "elements": [
+        {
+          "type": "rect",
+          "role": "background",
+          "props": {
+            "left": 0,
+            "top": 0,
+            "width": 1,
+            "height": 1,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 1 },
+              "colorStops": [
+                { "offset": 0, "color": "#134e4a" },
+                { "offset": 0.5, "color": "#115e59" },
+                { "offset": 1, "color": "#0f766e" }
+              ]
+            },
+            "selectable": true,
+            "evented": true,
+            "name": "background"
+          }
+        },
+        {
+          "type": "circle",
+          "props": {
+            "left": 0.75,
+            "top": 0.6,
+            "radius": 0.35,
+            "fill": "rgba(255, 255, 255, 0.04)"
+          }
+        },
+        {
+          "type": "rect",
+          "role": "placeholder",
+          "props": {
+            "left": 0.5,
+            "top": 0.08,
+            "width": 0.46,
+            "height": 0.84,
+            "fill": "rgba(255, 255, 255, 0.04)",
+            "stroke": "rgba(255, 255, 255, 0.15)",
+            "strokeWidth": 1,
+            "strokeDashArray": [10, 6],
+            "rx": 24,
+            "ry": 24
+          }
+        },
+        {
+          "type": "circle",
+          "props": {
+            "left": 0.04,
+            "top": 0.06,
+            "radius": 0.035,
+            "fill": "#a7f3d0"
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.12,
+            "top": 0.075,
+            "width": 0.35,
+            "text": "ECO-RESPONSABLE",
+            "fontSize": 10,
+            "fontFamily": "Space Grotesk",
+            "fill": "#a7f3d0",
+            "fontWeight": 600,
+            "charSpacing": 100
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.18,
+            "width": 0.44,
+            "text": "Maison passive\nen pleine nature",
+            "fontSize": 38,
+            "fontFamily": "Playfair Display",
+            "fill": "#ffffff",
+            "fontWeight": 600,
+            "lineHeight": 1.12
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.42,
+            "width": 0.44,
+            "text": "Annecy - Lac",
+            "fontSize": 14,
+            "fontFamily": "Space Grotesk",
+            "fill": "#a7f3d0",
+            "fontWeight": 500
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.48,
+            "width": 0.44,
+            "text": "4 pieces  ·  140 m2\nPanneaux solaires\nJardin 800 m2  ·  Potager",
+            "fontSize": 13,
+            "fontFamily": "Space Grotesk",
+            "fill": "rgba(255, 255, 255, 0.75)",
+            "lineHeight": 1.6
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.04,
+            "top": 0.68,
+            "width": 0.32,
+            "height": 0.11,
+            "fill": "#a7f3d0",
+            "rx": 10,
+            "ry": 10
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.71,
+            "width": 0.32,
+            "text": "520 000 EUR",
+            "fontSize": 22,
+            "fontFamily": "Space Grotesk",
+            "fill": "#134e4a",
+            "fontWeight": 700,
+            "textAlign": "center"
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.84,
+            "width": 0.44,
+            "text": "Classe energie A",
+            "fontSize": 12,
+            "fontFamily": "Space Grotesk",
+            "fill": "rgba(255, 255, 255, 0.6)"
+          }
+        }
+      ],
+      "bgColor": "#134e4a"
+    },
+    "leaderboard": {
+      "name": "Banniere",
+      "description": "Format banniere 728x90",
+      "thumbnail": "linear-gradient(90deg, #1a1a2e 0%, #16213e 100%)",
+      "formats": ["gads-leaderboard"],
+      "elements": [
+        {
+          "type": "rect",
+          "role": "background",
+          "props": {
+            "left": 0,
+            "top": 0,
+            "width": 1,
+            "height": 1,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 0 },
+              "colorStops": [
+                { "offset": 0, "color": "#0f172a" },
+                { "offset": 0.5, "color": "#1e293b" },
+                { "offset": 1, "color": "#0f172a" }
+              ]
+            },
+            "selectable": true,
+            "evented": true,
+            "name": "background"
+          }
+        },
+        {
+          "type": "rect",
+          "role": "placeholder",
+          "props": {
+            "left": 0.015,
+            "top": 0.08,
+            "width": 0.16,
+            "height": 0.84,
+            "fill": "rgba(255, 255, 255, 0.05)",
+            "strokeDashArray": [5, 4],
+            "stroke": "rgba(255, 255, 255, 0.2)",
+            "strokeWidth": 1,
+            "rx": 8,
+            "ry": 8
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.19,
+            "top": 0.15,
+            "width": 0.003,
+            "height": 0.7,
+            "fill": "#f97316"
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.21,
+            "top": 0.22,
+            "width": 0.38,
+            "text": "Appartement 3P - Paris 15e",
+            "fontSize": 18,
+            "fontFamily": "Playfair Display",
+            "fill": "#ffffff",
+            "fontWeight": 600
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.21,
+            "top": 0.58,
+            "width": 0.38,
+            "text": "75 m2 · 2 ch · Balcon · Cave",
+            "fontSize": 10,
+            "fontFamily": "Space Grotesk",
+            "fill": "rgba(255, 255, 255, 0.65)"
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.62,
+            "top": 0.15,
+            "width": 0.2,
+            "height": 0.7,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 0 },
+              "colorStops": [
+                { "offset": 0, "color": "#f97316" },
+                { "offset": 1, "color": "#fb923c" }
+              ]
+            },
+            "rx": 6,
+            "ry": 6
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.62,
+            "top": 0.38,
+            "width": 0.2,
+            "text": "485 000 EUR",
+            "fontSize": 14,
+            "fontFamily": "Space Grotesk",
+            "fill": "#ffffff",
+            "fontWeight": 700,
+            "textAlign": "center"
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.84,
+            "top": 0.2,
+            "width": 0.14,
+            "height": 0.6,
+            "fill": "#ffffff",
+            "rx": 6,
+            "ry": 6
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.84,
+            "top": 0.38,
+            "width": 0.14,
+            "text": "Voir",
+            "fontSize": 12,
+            "fontFamily": "Space Grotesk",
+            "fill": "#0f172a",
+            "fontWeight": 700,
+            "textAlign": "center"
+          }
+        }
+      ],
+      "bgColor": "#0f172a"
+    },
+    "portrait": {
+      "name": "Portrait",
+      "description": "Format story 600x900",
+      "thumbnail": "linear-gradient(180deg, #2d3436 0%, #000000 100%)",
+      "formats": ["gads-portrait"],
+      "elements": [
+        {
+          "type": "rect",
+          "role": "background",
+          "props": {
+            "left": 0,
+            "top": 0,
+            "width": 1,
+            "height": 1,
+            "fill": "#000000",
+            "selectable": true,
+            "evented": true,
+            "name": "background"
+          }
+        },
+        {
+          "type": "rect",
+          "role": "placeholder",
+          "props": {
+            "left": 0.04,
+            "top": 0.02,
+            "width": 0.92,
+            "height": 0.55,
+            "fill": "rgba(255, 255, 255, 0.03)",
+            "strokeDashArray": [10, 6],
+            "stroke": "rgba(255, 255, 255, 0.15)",
+            "strokeWidth": 1,
+            "rx": 16,
+            "ry": 16
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.04,
+            "top": 0.59,
+            "width": 0.92,
+            "height": 0.39,
+            "fill": "#ffffff",
+            "rx": 20,
+            "ry": 20
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.08,
+            "top": 0.62,
+            "width": 0.18,
+            "height": 0.035,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 0 },
+              "colorStops": [
+                { "offset": 0, "color": "#f97316" },
+                { "offset": 1, "color": "#fb923c" }
+              ]
+            },
+            "rx": 15,
+            "ry": 15
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.08,
+            "top": 0.627,
+            "width": 0.18,
+            "text": "NOUVEAU",
+            "fontSize": 9,
+            "fontFamily": "Space Grotesk",
+            "fill": "#ffffff",
+            "fontWeight": 700,
+            "textAlign": "center"
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.08,
+            "top": 0.68,
+            "width": 0.84,
+            "text": "Loft industriel\nau coeur de Lille",
+            "fontSize": 28,
+            "fontFamily": "Playfair Display",
+            "fill": "#1a1a1a",
+            "fontWeight": 600,
+            "lineHeight": 1.12
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.08,
+            "top": 0.8,
+            "width": 0.05,
+            "height": 0.003,
+            "fill": "#f97316"
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.08,
+            "top": 0.82,
+            "width": 0.5,
+            "text": "120 m2 · 3 pieces\nTerrasse 25 m2",
+            "fontSize": 12,
+            "fontFamily": "Space Grotesk",
+            "fill": "#666666",
+            "lineHeight": 1.5
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.55,
+            "top": 0.85,
+            "width": 0.37,
+            "text": "345 000 EUR",
+            "fontSize": 22,
+            "fontFamily": "Space Grotesk",
+            "fill": "#1a1a1a",
+            "fontWeight": 700,
+            "textAlign": "right"
+          }
+        }
+      ],
+      "bgColor": "#000000"
+    },
+    "square-modern": {
+      "name": "Carre",
+      "description": "Format carre 1080x1080",
+      "thumbnail": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "formats": ["gads-square"],
+      "elements": [
+        {
+          "type": "rect",
+          "role": "background",
+          "props": {
+            "left": 0,
+            "top": 0,
+            "width": 1,
+            "height": 1,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 1 },
+              "colorStops": [
+                { "offset": 0, "color": "#18181b" },
+                { "offset": 0.5, "color": "#27272a" },
+                { "offset": 1, "color": "#18181b" }
+              ]
+            },
+            "selectable": true,
+            "evented": true,
+            "name": "background"
+          }
+        },
+        {
+          "type": "rect",
+          "role": "placeholder",
+          "props": {
+            "left": 0.04,
+            "top": 0.04,
+            "width": 0.92,
+            "height": 0.55,
+            "fill": "rgba(255, 255, 255, 0.03)",
+            "strokeDashArray": [10, 6],
+            "stroke": "rgba(255, 255, 255, 0.15)",
+            "strokeWidth": 1,
+            "rx": 20,
+            "ry": 20
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.04,
+            "top": 0.04,
+            "width": 0.2,
+            "height": 0.04,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 0 },
+              "colorStops": [
+                { "offset": 0, "color": "#ef4444" },
+                { "offset": 1, "color": "#f97316" }
+              ]
+            },
+            "rx": 20,
+            "ry": 20
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.05,
+            "width": 0.2,
+            "text": "A SAISIR",
+            "fontSize": 10,
+            "fontFamily": "Space Grotesk",
+            "fill": "#ffffff",
+            "fontWeight": 700,
+            "textAlign": "center"
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.62,
+            "width": 0.92,
+            "text": "Maison de ville\nentierement renovee",
+            "fontSize": 32,
+            "fontFamily": "Playfair Display",
+            "fill": "#ffffff",
+            "fontWeight": 600,
+            "lineHeight": 1.12
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.04,
+            "top": 0.78,
+            "width": 0.06,
+            "height": 0.003,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 0 },
+              "colorStops": [
+                { "offset": 0, "color": "#ef4444" },
+                { "offset": 1, "color": "#f97316" }
+              ]
+            }
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.04,
+            "top": 0.8,
+            "width": 0.55,
+            "text": "Nantes - Chantenay\n4 pieces · 95 m2 · Jardin",
+            "fontSize": 13,
+            "fontFamily": "Space Grotesk",
+            "fill": "rgba(255, 255, 255, 0.7)",
+            "lineHeight": 1.5
+          }
+        },
+        {
+          "type": "rect",
+          "props": {
+            "left": 0.62,
+            "top": 0.82,
+            "width": 0.34,
+            "height": 0.1,
+            "fill": "#ffffff",
+            "rx": 10,
+            "ry": 10
+          }
+        },
+        {
+          "type": "textbox",
+          "props": {
+            "left": 0.62,
+            "top": 0.845,
+            "width": 0.34,
+            "text": "298 000 EUR",
+            "fontSize": 18,
+            "fontFamily": "Space Grotesk",
+            "fill": "#18181b",
+            "fontWeight": 700,
+            "textAlign": "center"
+          }
+        }
+      ],
+      "bgColor": "#18181b"
+    }
+  }
+}

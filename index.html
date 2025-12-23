@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Systimmo Studio - Editeur d'annonces</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark">Systimmo</span>
+          <span class="brand-sub">Studio Ads</span>
+        </div>
+        <div class="project">
+          <input type="text" id="project-name" value="Annonce Google Ads" aria-label="Nom du projet" />
+        </div>
+        <div class="toolbar">
+          <button class="icon-btn ghost" id="undo" type="button" data-tooltip="Annuler (Ctrl+Z)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v6h6"/><path d="M3 13a9 9 0 1 0 2.636-6.364L3 9"/></svg>
+          </button>
+          <button class="icon-btn ghost" id="redo" type="button" data-tooltip="Retablir (Ctrl+Y)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 7v6h-6"/><path d="M21 13a9 9 0 1 1-2.636-6.364L21 9"/></svg>
+          </button>
+          <div class="toolbar-divider"></div>
+          <button class="icon-btn ghost" id="duplicate" type="button" data-tooltip="Dupliquer (Ctrl+D)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </button>
+          <button class="icon-btn ghost" id="bring-forward" type="button" data-tooltip="Avancer (Ctrl+])">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M4 16V6a2 2 0 0 1 2-2h10"/></svg>
+          </button>
+          <button class="icon-btn ghost" id="send-backward" type="button" data-tooltip="Reculer (Ctrl+[)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="12" height="12" rx="2"/><path d="M20 8v10a2 2 0 0 1-2 2H8"/></svg>
+          </button>
+          <button class="icon-btn danger" id="delete" type="button" data-tooltip="Supprimer (Suppr)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/></svg>
+          </button>
+          <div class="toolbar-divider"></div>
+          <button class="primary" id="export" type="button">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Exporter
+          </button>
+        </div>
+      </header>
+
+      <aside class="sidebar left">
+        <section class="panel">
+          <h3>Format</h3>
+          <select id="preset-select"></select>
+          <div class="size-inputs">
+            <input type="number" id="custom-width" min="200" max="2000" value="1200" placeholder="L" />
+            <span class="size-x">×</span>
+            <input type="number" id="custom-height" min="200" max="2000" value="628" placeholder="H" />
+            <button class="icon-btn ghost" id="apply-custom-size" type="button" data-tooltip="Appliquer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20,6 9,17 4,12"/></svg>
+            </button>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>Ajouter</h3>
+          <div class="tool-grid">
+            <button class="tool-btn" id="upload-image" type="button" data-tooltip="Importer image">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+              <span>Image</span>
+            </button>
+            <input id="image-input" type="file" accept="image/*" hidden />
+            <button class="tool-btn" id="upload-background" type="button" data-tooltip="Image de fond">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 15l6-6 12 12"/></svg>
+              <span>Fond</span>
+            </button>
+            <input id="bg-input" type="file" accept="image/*" hidden />
+            <button class="tool-btn" id="add-title" type="button" data-tooltip="Ajouter titre">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3"/><path d="M12 4v16"/><path d="M8 20h8"/></svg>
+              <span>Titre</span>
+            </button>
+            <button class="tool-btn" id="add-text" type="button" data-tooltip="Ajouter texte">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 6H7l-1 12h12l-1-12z"/><path d="M9 6V4h6v2"/><path d="M12 10v4"/></svg>
+              <span>Texte</span>
+            </button>
+            <button class="tool-btn" id="add-price" type="button" data-tooltip="Badge prix">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              <span>Prix</span>
+            </button>
+          </div>
+          <h4 class="subsection">Formes</h4>
+          <div class="tool-grid compact">
+            <button class="tool-btn small" id="add-rect" type="button" data-tooltip="Rectangle">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/></svg>
+            </button>
+            <button class="tool-btn small" id="add-circle" type="button" data-tooltip="Cercle">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg>
+            </button>
+            <button class="tool-btn small" id="add-triangle" type="button" data-tooltip="Triangle">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3L22 21H2L12 3z"/></svg>
+            </button>
+            <button class="tool-btn small" id="add-line" type="button" data-tooltip="Ligne">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <button class="tool-btn small" id="open-shapes-panel" type="button" data-tooltip="Plus de formes">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+            </button>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>Templates</h3>
+          <div class="template-grid" id="template-grid">
+            <button class="template-btn" data-template="premium" type="button">
+              <div class="template-preview" style="background: linear-gradient(135deg, #0a0a0c 0%, #12121a 50%, #0f0f12 100%);"></div>
+              <span>Premium</span>
+            </button>
+            <button class="template-btn" data-template="minimal" type="button">
+              <div class="template-preview" style="background: #fafafa;"></div>
+              <span>Minimal</span>
+            </button>
+            <button class="template-btn" data-template="vitrine" type="button">
+              <div class="template-preview" style="background: linear-gradient(135deg, #1e3a5f 0%, #0d1b2a 100%);"></div>
+              <span>Vitrine</span>
+            </button>
+            <button class="template-btn" data-template="prestige" type="button">
+              <div class="template-preview" style="background: linear-gradient(90deg, #c8aa6e 0%, #000 2%, #000 100%);"></div>
+              <span>Prestige</span>
+            </button>
+            <button class="template-btn" data-template="estimation" type="button">
+              <div class="template-preview" style="background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #a855f7 100%);"></div>
+              <span>Estimation</span>
+            </button>
+            <button class="template-btn" data-template="urban" type="button">
+              <div class="template-preview" style="background: linear-gradient(180deg, #0f172a 0%, #1e293b 85%, #f97316 100%);"></div>
+              <span>Urban</span>
+            </button>
+            <button class="template-btn" data-template="nature" type="button">
+              <div class="template-preview" style="background: linear-gradient(135deg, #134e4a 0%, #0f766e 100%);"></div>
+              <span>Nature</span>
+            </button>
+            <button class="template-btn" data-template="leaderboard" type="button">
+              <div class="template-preview" style="background: linear-gradient(90deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);"></div>
+              <span>Banniere</span>
+            </button>
+            <button class="template-btn" data-template="portrait" type="button">
+              <div class="template-preview" style="background: linear-gradient(180deg, #000 0%, #000 60%, #fff 60%, #fff 100%);"></div>
+              <span>Portrait</span>
+            </button>
+            <button class="template-btn" data-template="square-modern" type="button">
+              <div class="template-preview" style="background: linear-gradient(135deg, #18181b 0%, #27272a 50%, #18181b 100%);"></div>
+              <span>Carre</span>
+            </button>
+          </div>
+        </section>
+      </aside>
+
+      <main class="workspace">
+        <div class="canvas-frame" id="canvas-frame">
+          <div class="canvas-stage" id="canvas-stage">
+            <canvas id="editor-canvas"></canvas>
+          </div>
+        </div>
+        <div class="workspace-notes">
+          <div class="notes-left">
+            <span class="tag" id="size-label">1200 × 628</span>
+            <span class="tag">Zone securite 6%</span>
+          </div>
+          <div class="notes-right">
+            <label class="zoom">
+              <input type="range" id="zoom-range" min="0.4" max="2" step="0.05" value="1" />
+              <span id="zoom-label">100%</span>
+            </label>
+            <button class="icon-btn ghost" id="zoom-fit" type="button" data-tooltip="Ajuster a l'ecran">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+            </button>
+            <button class="icon-btn ghost" id="toggle-guides" type="button" data-tooltip="Afficher/Masquer guides">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+            </button>
+            <button class="icon-btn ghost" id="toggle-snap" type="button" data-tooltip="Alignement magnetique">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M2 12h20"/><circle cx="12" cy="12" r="2"/></svg>
+            </button>
+          </div>
+        </div>
+      </main>
+
+      <aside class="sidebar right">
+        <section class="panel">
+          <h3>Canvas</h3>
+          <div class="field">
+            <label>Couleur de fond</label>
+            <div class="color-row">
+              <input type="color" id="bg-color" value="#ffffff" />
+              <button class="icon-btn ghost small" id="lock-background" type="button" data-tooltip="Verrouiller fond">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </button>
+              <button class="icon-btn ghost small" id="unlock-background" type="button" data-tooltip="Deverrouiller fond">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" id="properties-panel">
+          <h3>Proprietes</h3>
+          <p class="hint" id="empty-selection">Selectionnez un element pour modifier ses proprietes.</p>
+
+          <div class="prop-group" data-panel="common">
+            <div class="field">
+              <label>Opacite</label>
+              <input type="range" id="opacity" min="0.1" max="1" step="0.05" value="1" />
+            </div>
+          </div>
+
+          <div class="prop-group" data-panel="text">
+            <div class="field">
+              <label>Police</label>
+              <select id="font-family">
+                <option value="Space Grotesk">Space Grotesk</option>
+                <option value="Playfair Display">Playfair Display</option>
+                <option value="Archivo">Archivo</option>
+                <option value="Libre Baskerville">Libre Baskerville</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Taille</label>
+              <input type="number" id="font-size" min="10" max="160" value="48" />
+            </div>
+            <div class="button-row">
+              <button class="icon-btn ghost" id="font-bold" type="button" data-tooltip="Gras">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h8a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6z"/><path d="M6 12h9a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6z"/></svg>
+              </button>
+              <button class="icon-btn ghost" id="font-italic" type="button" data-tooltip="Italique">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="4" x2="10" y2="4"/><line x1="14" y1="20" x2="5" y2="20"/><line x1="15" y1="4" x2="9" y2="20"/></svg>
+              </button>
+              <button class="icon-btn ghost" id="font-underline" type="button" data-tooltip="Souligne">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v6a6 6 0 0 0 12 0V4"/><line x1="4" y1="20" x2="20" y2="20"/></svg>
+              </button>
+              <div class="btn-divider"></div>
+              <button class="icon-btn ghost" data-align="left" type="button" data-tooltip="Aligner gauche">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="15" y2="12"/><line x1="3" y1="18" x2="18" y2="18"/></svg>
+              </button>
+              <button class="icon-btn ghost" data-align="center" type="button" data-tooltip="Centrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="6" y1="12" x2="18" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+              </button>
+              <button class="icon-btn ghost" data-align="right" type="button" data-tooltip="Aligner droite">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="9" y1="12" x2="21" y2="12"/><line x1="6" y1="18" x2="21" y2="18"/></svg>
+              </button>
+            </div>
+            <div class="field">
+              <label>Couleur</label>
+              <input type="color" id="fill-color" value="#111111" />
+            </div>
+          </div>
+
+          <div class="prop-group" data-panel="shape" data-fill-mode="solid">
+            <div class="field">
+              <label>Remplissage</label>
+              <select id="shape-fill-mode">
+                <option value="solid">Couleur</option>
+                <option value="gradient">Degrade</option>
+              </select>
+            </div>
+            <div class="field" id="shape-fill-solid">
+              <label>Couleur</label>
+              <input type="color" id="shape-fill" value="#f4b860" />
+            </div>
+            <div class="field" id="shape-fill-gradient" hidden>
+              <label>Degrade</label>
+              <div class="gradient-row">
+                <input type="color" id="shape-gradient-start" value="#f4b860" />
+                <input type="color" id="shape-gradient-end" value="#c8aa6e" />
+              </div>
+              <select id="shape-gradient-direction" aria-label="Direction du degrade">
+                <option value="horizontal">Horizontal</option>
+                <option value="vertical">Vertical</option>
+                <option value="diagonal" selected>Diagonal</option>
+                <option value="diagonal-reverse">Diagonal inverse</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Image</label>
+              <div class="button-row">
+                <button class="ghost small" id="shape-image-fill" type="button">Remplir avec image</button>
+              </div>
+              <input type="file" id="shape-image-input" accept="image/*" hidden />
+            </div>
+            <div class="field">
+              <label>Contour</label>
+              <div class="color-row">
+                <input type="color" id="stroke-color" value="#1b1b1f" />
+                <input type="number" id="stroke-width" min="0" max="20" value="2" placeholder="px" />
+              </div>
+            </div>
+          </div>
+
+          <div class="prop-group" data-panel="image">
+            <div class="field">
+              <label>Luminosite</label>
+              <input type="range" id="filter-brightness" min="-1" max="1" step="0.05" value="0" />
+            </div>
+            <div class="field">
+              <label>Contraste</label>
+              <input type="range" id="filter-contrast" min="-1" max="1" step="0.05" value="0" />
+            </div>
+            <div class="field">
+              <label>Saturation</label>
+              <input type="range" id="filter-saturation" min="-1" max="1" step="0.05" value="0" />
+            </div>
+            <div class="button-row">
+              <button class="ghost small" id="set-as-background" type="button">Mettre en fond</button>
+              <button class="ghost small" id="reset-filters" type="button">Reset</button>
+            </div>
+          </div>
+        </section>
+      </aside>
+
+      <!-- Context Menu -->
+      <div class="context-menu" id="context-menu">
+        <button class="context-item" data-action="duplicate">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          Dupliquer
+          <span class="shortcut">Ctrl+D</span>
+        </button>
+        <button class="context-item" data-action="copy">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          Copier
+          <span class="shortcut">Ctrl+C</span>
+        </button>
+        <button class="context-item" data-action="paste">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/></svg>
+          Coller
+          <span class="shortcut">Ctrl+V</span>
+        </button>
+        <div class="context-divider"></div>
+        <button class="context-item" data-action="bring-front">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M4 16V6a2 2 0 0 1 2-2h10"/></svg>
+          Premier plan
+        </button>
+        <button class="context-item" data-action="bring-forward">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M4 16V6a2 2 0 0 1 2-2h10"/></svg>
+          Avancer
+          <span class="shortcut">Ctrl+]</span>
+        </button>
+        <button class="context-item" data-action="send-backward">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="12" height="12" rx="2"/><path d="M20 8v10a2 2 0 0 1-2 2H8"/></svg>
+          Reculer
+          <span class="shortcut">Ctrl+[</span>
+        </button>
+        <button class="context-item" data-action="send-back">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="12" height="12" rx="2"/><path d="M20 8v10a2 2 0 0 1-2 2H8"/></svg>
+          Arriere-plan
+        </button>
+        <div class="context-divider"></div>
+        <button class="context-item" data-action="lock">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Verrouiller
+        </button>
+        <button class="context-item danger" data-action="delete">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/></svg>
+          Supprimer
+          <span class="shortcut">Suppr</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Shapes Modal -->
+    <div class="modal-overlay" id="shapes-modal">
+      <div class="modal shapes-modal">
+        <div class="modal-header">
+          <h3>Formes</h3>
+          <button class="icon-btn ghost" id="close-shapes-modal" type="button">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div class="modal-body" id="shapes-container"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

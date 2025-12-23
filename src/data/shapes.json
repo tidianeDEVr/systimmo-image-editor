@@ -1,0 +1,981 @@
+{
+  "shapes": {
+    "basic": {
+      "name": "Formes de base",
+      "items": [
+        {
+          "id": "rectangle",
+          "name": "Rectangle",
+          "icon": "rect",
+          "type": "rect",
+          "props": {
+            "width": 0.35,
+            "height": 0.2,
+            "fill": "#f4b860",
+            "stroke": "#1b1b1f",
+            "strokeWidth": 2,
+            "rx": 18,
+            "ry": 18
+          }
+        },
+        {
+          "id": "circle",
+          "name": "Cercle",
+          "icon": "circle",
+          "type": "circle",
+          "props": {
+            "radius": 0.1,
+            "fill": "#f4b860",
+            "stroke": "#1b1b1f",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "id": "line",
+          "name": "Ligne",
+          "icon": "line",
+          "type": "line",
+          "props": {
+            "points": [0, 0, 260, 0],
+            "stroke": "#1b1b1f",
+            "strokeWidth": 4,
+            "strokeLineCap": "round"
+          }
+        },
+        {
+          "id": "triangle",
+          "name": "Triangle",
+          "icon": "triangle",
+          "type": "triangle",
+          "props": {
+            "width": 0.2,
+            "height": 0.2,
+            "fill": "#f4b860",
+            "stroke": "#1b1b1f",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "id": "square",
+          "name": "Carre",
+          "icon": "square",
+          "type": "rect",
+          "props": {
+            "width": 0.15,
+            "height": 0.15,
+            "fill": "#f4b860",
+            "stroke": "#1b1b1f",
+            "strokeWidth": 2
+          }
+        }
+      ]
+    },
+    "badges": {
+      "name": "Badges & Etiquettes",
+      "items": [
+        {
+          "id": "badge-pill",
+          "name": "Badge Pilule",
+          "icon": "pill",
+          "type": "rect",
+          "props": {
+            "width": 0.18,
+            "height": 0.055,
+            "fill": "#e8b86d",
+            "rx": 50,
+            "ry": 50
+          }
+        },
+        {
+          "id": "badge-rounded",
+          "name": "Badge Arrondi",
+          "icon": "badge",
+          "type": "rect",
+          "props": {
+            "width": 0.2,
+            "height": 0.08,
+            "fill": "#ff6b6b",
+            "rx": 8,
+            "ry": 8
+          }
+        },
+        {
+          "id": "badge-tag",
+          "name": "Etiquette Prix",
+          "icon": "tag",
+          "type": "rect",
+          "props": {
+            "width": 0.25,
+            "height": 0.1,
+            "fill": "#ffffff",
+            "stroke": "#1b1b1f",
+            "strokeWidth": 2,
+            "rx": 4,
+            "ry": 4
+          }
+        },
+        {
+          "id": "badge-ribbon",
+          "name": "Ruban",
+          "icon": "ribbon",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 0, "y": 0 },
+              { "x": 150, "y": 0 },
+              { "x": 150, "y": 60 },
+              { "x": 75, "y": 45 },
+              { "x": 0, "y": 60 }
+            ],
+            "fill": "#c8aa6e"
+          }
+        },
+        {
+          "id": "badge-corner",
+          "name": "Badge Coin",
+          "icon": "corner",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 0, "y": 0 },
+              { "x": 120, "y": 0 },
+              { "x": 0, "y": 120 }
+            ],
+            "fill": "#ef4444"
+          }
+        },
+        {
+          "id": "badge-burst",
+          "name": "Badge Eclat",
+          "icon": "burst",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 50, "y": 0 },
+              { "x": 58, "y": 18 },
+              { "x": 79, "y": 10 },
+              { "x": 72, "y": 30 },
+              { "x": 95, "y": 35 },
+              { "x": 77, "y": 48 },
+              { "x": 95, "y": 65 },
+              { "x": 72, "y": 70 },
+              { "x": 79, "y": 90 },
+              { "x": 58, "y": 82 },
+              { "x": 50, "y": 100 },
+              { "x": 42, "y": 82 },
+              { "x": 21, "y": 90 },
+              { "x": 28, "y": 70 },
+              { "x": 5, "y": 65 },
+              { "x": 23, "y": 48 },
+              { "x": 5, "y": 35 },
+              { "x": 28, "y": 30 },
+              { "x": 21, "y": 10 },
+              { "x": 42, "y": 18 }
+            ],
+            "fill": "#f97316",
+            "scale": 1.2
+          }
+        }
+      ]
+    },
+    "decorative": {
+      "name": "Decoratifs",
+      "items": [
+        {
+          "id": "star",
+          "name": "Etoile",
+          "icon": "star",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 50, "y": 0 },
+              { "x": 61, "y": 35 },
+              { "x": 98, "y": 35 },
+              { "x": 68, "y": 57 },
+              { "x": 79, "y": 91 },
+              { "x": 50, "y": 70 },
+              { "x": 21, "y": 91 },
+              { "x": 32, "y": 57 },
+              { "x": 2, "y": 35 },
+              { "x": 39, "y": 35 }
+            ],
+            "fill": "#f4b860",
+            "scale": 1.5
+          }
+        },
+        {
+          "id": "hexagon",
+          "name": "Hexagone",
+          "icon": "hexagon",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 50, "y": 0 },
+              { "x": 93, "y": 25 },
+              { "x": 93, "y": 75 },
+              { "x": 50, "y": 100 },
+              { "x": 7, "y": 75 },
+              { "x": 7, "y": 25 }
+            ],
+            "fill": "#667eea",
+            "scale": 1.5
+          }
+        },
+        {
+          "id": "diamond",
+          "name": "Losange",
+          "icon": "diamond",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 50, "y": 0 },
+              { "x": 100, "y": 50 },
+              { "x": 50, "y": 100 },
+              { "x": 0, "y": 50 }
+            ],
+            "fill": "#c8aa6e",
+            "scale": 1.5
+          }
+        },
+        {
+          "id": "arrow-right",
+          "name": "Fleche Droite",
+          "icon": "arrow",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 0, "y": 30 },
+              { "x": 70, "y": 30 },
+              { "x": 70, "y": 0 },
+              { "x": 100, "y": 50 },
+              { "x": 70, "y": 100 },
+              { "x": 70, "y": 70 },
+              { "x": 0, "y": 70 }
+            ],
+            "fill": "#1b1b1f",
+            "scale": 1.5
+          }
+        },
+        {
+          "id": "chevron-right",
+          "name": "Chevron",
+          "icon": "chevron",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 0, "y": 0 },
+              { "x": 40, "y": 0 },
+              { "x": 80, "y": 50 },
+              { "x": 40, "y": 100 },
+              { "x": 0, "y": 100 },
+              { "x": 40, "y": 50 }
+            ],
+            "fill": "#6366f1",
+            "scale": 1.5
+          }
+        },
+        {
+          "id": "cross",
+          "name": "Croix",
+          "icon": "cross",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 35, "y": 0 },
+              { "x": 65, "y": 0 },
+              { "x": 65, "y": 35 },
+              { "x": 100, "y": 35 },
+              { "x": 100, "y": 65 },
+              { "x": 65, "y": 65 },
+              { "x": 65, "y": 100 },
+              { "x": 35, "y": 100 },
+              { "x": 35, "y": 65 },
+              { "x": 0, "y": 65 },
+              { "x": 0, "y": 35 },
+              { "x": 35, "y": 35 }
+            ],
+            "fill": "#ef4444",
+            "scale": 1.5
+          }
+        },
+        {
+          "id": "heart",
+          "name": "Coeur",
+          "icon": "heart",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 50, "y": 20 },
+              { "x": 55, "y": 15 },
+              { "x": 65, "y": 5 },
+              { "x": 80, "y": 5 },
+              { "x": 95, "y": 15 },
+              { "x": 100, "y": 30 },
+              { "x": 95, "y": 50 },
+              { "x": 50, "y": 100 },
+              { "x": 5, "y": 50 },
+              { "x": 0, "y": 30 },
+              { "x": 5, "y": 15 },
+              { "x": 20, "y": 5 },
+              { "x": 35, "y": 5 },
+              { "x": 45, "y": 15 }
+            ],
+            "fill": "#ec4899",
+            "scale": 1.5
+          }
+        },
+        {
+          "id": "octagon",
+          "name": "Octogone",
+          "icon": "octagon",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 30, "y": 0 },
+              { "x": 70, "y": 0 },
+              { "x": 100, "y": 30 },
+              { "x": 100, "y": 70 },
+              { "x": 70, "y": 100 },
+              { "x": 30, "y": 100 },
+              { "x": 0, "y": 70 },
+              { "x": 0, "y": 30 }
+            ],
+            "fill": "#0f766e",
+            "scale": 1.5
+          }
+        }
+      ]
+    },
+    "real-estate": {
+      "name": "Immobilier",
+      "items": [
+        {
+          "id": "house-icon",
+          "name": "Maison",
+          "icon": "home",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 50, "y": 0 },
+              { "x": 100, "y": 40 },
+              { "x": 85, "y": 40 },
+              { "x": 85, "y": 100 },
+              { "x": 15, "y": 100 },
+              { "x": 15, "y": 40 },
+              { "x": 0, "y": 40 }
+            ],
+            "fill": "#1e3a5f",
+            "scale": 1.5
+          }
+        },
+        {
+          "id": "building",
+          "name": "Immeuble",
+          "icon": "building",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 10, "y": 0 },
+              { "x": 90, "y": 0 },
+              { "x": 90, "y": 100 },
+              { "x": 10, "y": 100 }
+            ],
+            "fill": "#334155",
+            "stroke": "#1e293b",
+            "strokeWidth": 3,
+            "scale": 1.5
+          }
+        },
+        {
+          "id": "key-simple",
+          "name": "Cle",
+          "icon": "key",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 0, "y": 30 },
+              { "x": 10, "y": 20 },
+              { "x": 30, "y": 20 },
+              { "x": 30, "y": 30 },
+              { "x": 60, "y": 30 },
+              { "x": 60, "y": 20 },
+              { "x": 70, "y": 20 },
+              { "x": 70, "y": 40 },
+              { "x": 80, "y": 40 },
+              { "x": 80, "y": 50 },
+              { "x": 100, "y": 50 },
+              { "x": 100, "y": 70 },
+              { "x": 80, "y": 70 },
+              { "x": 80, "y": 60 },
+              { "x": 70, "y": 60 },
+              { "x": 70, "y": 80 },
+              { "x": 60, "y": 80 },
+              { "x": 60, "y": 70 },
+              { "x": 30, "y": 70 },
+              { "x": 30, "y": 80 },
+              { "x": 10, "y": 80 },
+              { "x": 0, "y": 70 }
+            ],
+            "fill": "#c8aa6e",
+            "scale": 1.5
+          }
+        },
+        {
+          "id": "pin-location",
+          "name": "Localisation",
+          "icon": "pin",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 50, "y": 100 },
+              { "x": 15, "y": 55 },
+              { "x": 5, "y": 35 },
+              { "x": 5, "y": 25 },
+              { "x": 15, "y": 10 },
+              { "x": 30, "y": 2 },
+              { "x": 50, "y": 0 },
+              { "x": 70, "y": 2 },
+              { "x": 85, "y": 10 },
+              { "x": 95, "y": 25 },
+              { "x": 95, "y": 35 },
+              { "x": 85, "y": 55 }
+            ],
+            "fill": "#ef4444",
+            "scale": 1.5
+          }
+        },
+        {
+          "id": "bed",
+          "name": "Chambre",
+          "icon": "bed",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 0, "y": 40 },
+              { "x": 0, "y": 100 },
+              { "x": 10, "y": 100 },
+              { "x": 10, "y": 80 },
+              { "x": 90, "y": 80 },
+              { "x": 90, "y": 100 },
+              { "x": 100, "y": 100 },
+              { "x": 100, "y": 40 },
+              { "x": 90, "y": 40 },
+              { "x": 90, "y": 60 },
+              { "x": 10, "y": 60 },
+              { "x": 10, "y": 40 },
+              { "x": 30, "y": 40 },
+              { "x": 30, "y": 20 },
+              { "x": 10, "y": 20 },
+              { "x": 10, "y": 0 },
+              { "x": 40, "y": 0 },
+              { "x": 40, "y": 40 }
+            ],
+            "fill": "#64748b",
+            "scale": 1.2
+          }
+        },
+        {
+          "id": "bath",
+          "name": "Salle de bain",
+          "icon": "bath",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 0, "y": 0 },
+              { "x": 10, "y": 0 },
+              { "x": 10, "y": 40 },
+              { "x": 90, "y": 40 },
+              { "x": 90, "y": 0 },
+              { "x": 100, "y": 0 },
+              { "x": 100, "y": 50 },
+              { "x": 95, "y": 60 },
+              { "x": 90, "y": 70 },
+              { "x": 90, "y": 100 },
+              { "x": 80, "y": 100 },
+              { "x": 80, "y": 70 },
+              { "x": 20, "y": 70 },
+              { "x": 20, "y": 100 },
+              { "x": 10, "y": 100 },
+              { "x": 10, "y": 70 },
+              { "x": 5, "y": 60 },
+              { "x": 0, "y": 50 }
+            ],
+            "fill": "#0ea5e9",
+            "scale": 1.2
+          }
+        },
+        {
+          "id": "car",
+          "name": "Parking",
+          "icon": "car",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 10, "y": 40 },
+              { "x": 20, "y": 20 },
+              { "x": 35, "y": 10 },
+              { "x": 65, "y": 10 },
+              { "x": 80, "y": 20 },
+              { "x": 90, "y": 40 },
+              { "x": 100, "y": 50 },
+              { "x": 100, "y": 80 },
+              { "x": 90, "y": 80 },
+              { "x": 90, "y": 100 },
+              { "x": 70, "y": 100 },
+              { "x": 70, "y": 80 },
+              { "x": 30, "y": 80 },
+              { "x": 30, "y": 100 },
+              { "x": 10, "y": 100 },
+              { "x": 10, "y": 80 },
+              { "x": 0, "y": 80 },
+              { "x": 0, "y": 50 }
+            ],
+            "fill": "#1e293b",
+            "scale": 1.3
+          }
+        },
+        {
+          "id": "tree",
+          "name": "Jardin",
+          "icon": "tree",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 50, "y": 0 },
+              { "x": 85, "y": 30 },
+              { "x": 70, "y": 30 },
+              { "x": 95, "y": 55 },
+              { "x": 75, "y": 55 },
+              { "x": 100, "y": 80 },
+              { "x": 60, "y": 80 },
+              { "x": 60, "y": 100 },
+              { "x": 40, "y": 100 },
+              { "x": 40, "y": 80 },
+              { "x": 0, "y": 80 },
+              { "x": 25, "y": 55 },
+              { "x": 5, "y": 55 },
+              { "x": 30, "y": 30 },
+              { "x": 15, "y": 30 }
+            ],
+            "fill": "#22c55e",
+            "scale": 1.5
+          }
+        }
+      ]
+    },
+    "arrows-pointers": {
+      "name": "Fleches & Pointeurs",
+      "items": [
+        {
+          "id": "arrow-up",
+          "name": "Fleche Haut",
+          "icon": "arrow-up",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 50, "y": 0 },
+              { "x": 100, "y": 50 },
+              { "x": 70, "y": 50 },
+              { "x": 70, "y": 100 },
+              { "x": 30, "y": 100 },
+              { "x": 30, "y": 50 },
+              { "x": 0, "y": 50 }
+            ],
+            "fill": "#10b981",
+            "scale": 1.5
+          }
+        },
+        {
+          "id": "arrow-down",
+          "name": "Fleche Bas",
+          "icon": "arrow-down",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 30, "y": 0 },
+              { "x": 70, "y": 0 },
+              { "x": 70, "y": 50 },
+              { "x": 100, "y": 50 },
+              { "x": 50, "y": 100 },
+              { "x": 0, "y": 50 },
+              { "x": 30, "y": 50 }
+            ],
+            "fill": "#ef4444",
+            "scale": 1.5
+          }
+        },
+        {
+          "id": "curved-arrow",
+          "name": "Fleche Courbe",
+          "icon": "curved",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 0, "y": 60 },
+              { "x": 10, "y": 40 },
+              { "x": 25, "y": 25 },
+              { "x": 45, "y": 15 },
+              { "x": 70, "y": 15 },
+              { "x": 70, "y": 0 },
+              { "x": 100, "y": 30 },
+              { "x": 70, "y": 60 },
+              { "x": 70, "y": 45 },
+              { "x": 50, "y": 45 },
+              { "x": 35, "y": 55 },
+              { "x": 25, "y": 70 },
+              { "x": 20, "y": 85 },
+              { "x": 10, "y": 75 }
+            ],
+            "fill": "#6366f1",
+            "scale": 1.5
+          }
+        },
+        {
+          "id": "double-arrow",
+          "name": "Double Fleche",
+          "icon": "double-arrow",
+          "type": "polygon",
+          "props": {
+            "points": [
+              { "x": 0, "y": 50 },
+              { "x": 25, "y": 20 },
+              { "x": 25, "y": 35 },
+              { "x": 75, "y": 35 },
+              { "x": 75, "y": 20 },
+              { "x": 100, "y": 50 },
+              { "x": 75, "y": 80 },
+              { "x": 75, "y": 65 },
+              { "x": 25, "y": 65 },
+              { "x": 25, "y": 80 }
+            ],
+            "fill": "#f59e0b",
+            "scale": 1.5
+          }
+        }
+      ]
+    },
+    "gradients": {
+      "name": "Formes avec Gradient",
+      "items": [
+        {
+          "id": "gradient-rect-gold",
+          "name": "Rectangle Or",
+          "icon": "gradient",
+          "type": "rect",
+          "props": {
+            "width": 0.35,
+            "height": 0.15,
+            "rx": 12,
+            "ry": 12,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 1 },
+              "colorStops": [
+                { "offset": 0, "color": "#f4b860" },
+                { "offset": 1, "color": "#c8aa6e" }
+              ]
+            }
+          }
+        },
+        {
+          "id": "gradient-rect-blue",
+          "name": "Rectangle Bleu",
+          "icon": "gradient",
+          "type": "rect",
+          "props": {
+            "width": 0.35,
+            "height": 0.15,
+            "rx": 12,
+            "ry": 12,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 1 },
+              "colorStops": [
+                { "offset": 0, "color": "#667eea" },
+                { "offset": 1, "color": "#764ba2" }
+              ]
+            }
+          }
+        },
+        {
+          "id": "gradient-rect-dark",
+          "name": "Rectangle Sombre",
+          "icon": "gradient",
+          "type": "rect",
+          "props": {
+            "width": 0.35,
+            "height": 0.15,
+            "rx": 12,
+            "ry": 12,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 0 },
+              "colorStops": [
+                { "offset": 0, "color": "#1a1a2e" },
+                { "offset": 1, "color": "#16213e" }
+              ]
+            }
+          }
+        },
+        {
+          "id": "gradient-rect-sunset",
+          "name": "Rectangle Sunset",
+          "icon": "gradient",
+          "type": "rect",
+          "props": {
+            "width": 0.35,
+            "height": 0.15,
+            "rx": 12,
+            "ry": 12,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 1 },
+              "colorStops": [
+                { "offset": 0, "color": "#ff6b6b" },
+                { "offset": 0.5, "color": "#feca57" },
+                { "offset": 1, "color": "#ff9ff3" }
+              ]
+            }
+          }
+        },
+        {
+          "id": "gradient-rect-emerald",
+          "name": "Rectangle Emeraude",
+          "icon": "gradient",
+          "type": "rect",
+          "props": {
+            "width": 0.35,
+            "height": 0.15,
+            "rx": 12,
+            "ry": 12,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 1 },
+              "colorStops": [
+                { "offset": 0, "color": "#10b981" },
+                { "offset": 1, "color": "#059669" }
+              ]
+            }
+          }
+        },
+        {
+          "id": "gradient-rect-coral",
+          "name": "Rectangle Corail",
+          "icon": "gradient",
+          "type": "rect",
+          "props": {
+            "width": 0.35,
+            "height": 0.15,
+            "rx": 12,
+            "ry": 12,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 1 },
+              "colorStops": [
+                { "offset": 0, "color": "#f97316" },
+                { "offset": 1, "color": "#fb923c" }
+              ]
+            }
+          }
+        },
+        {
+          "id": "gradient-circle-gold",
+          "name": "Cercle Or",
+          "icon": "gradient-circle",
+          "type": "circle",
+          "props": {
+            "radius": 0.1,
+            "gradient": {
+              "type": "radial",
+              "coords": { "r1": 0, "r2": 1, "x1": 0.5, "y1": 0.5, "x2": 0.5, "y2": 0.5 },
+              "colorStops": [
+                { "offset": 0, "color": "#f4b860" },
+                { "offset": 1, "color": "#c8aa6e" }
+              ]
+            }
+          }
+        },
+        {
+          "id": "gradient-circle-blue",
+          "name": "Cercle Bleu",
+          "icon": "gradient-circle",
+          "type": "circle",
+          "props": {
+            "radius": 0.1,
+            "gradient": {
+              "type": "radial",
+              "coords": { "r1": 0, "r2": 1, "x1": 0.5, "y1": 0.5, "x2": 0.5, "y2": 0.5 },
+              "colorStops": [
+                { "offset": 0, "color": "#667eea" },
+                { "offset": 1, "color": "#764ba2" }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "overlays": {
+      "name": "Overlays",
+      "items": [
+        {
+          "id": "overlay-dark",
+          "name": "Overlay Sombre",
+          "icon": "overlay",
+          "type": "rect",
+          "props": {
+            "width": 1,
+            "height": 1,
+            "fill": "rgba(0, 0, 0, 0.5)"
+          }
+        },
+        {
+          "id": "overlay-gradient-bottom",
+          "name": "Gradient Bas",
+          "icon": "overlay",
+          "type": "rect",
+          "props": {
+            "width": 1,
+            "height": 0.5,
+            "top": 0.5,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 0, "y2": 1 },
+              "colorStops": [
+                { "offset": 0, "color": "rgba(0, 0, 0, 0)" },
+                { "offset": 1, "color": "rgba(0, 0, 0, 0.8)" }
+              ]
+            }
+          }
+        },
+        {
+          "id": "overlay-gradient-top",
+          "name": "Gradient Haut",
+          "icon": "overlay",
+          "type": "rect",
+          "props": {
+            "width": 1,
+            "height": 0.5,
+            "top": 0,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 0, "y2": 1 },
+              "colorStops": [
+                { "offset": 0, "color": "rgba(0, 0, 0, 0.8)" },
+                { "offset": 1, "color": "rgba(0, 0, 0, 0)" }
+              ]
+            }
+          }
+        },
+        {
+          "id": "overlay-vignette",
+          "name": "Vignette",
+          "icon": "overlay",
+          "type": "rect",
+          "props": {
+            "width": 1,
+            "height": 1,
+            "gradient": {
+              "type": "radial",
+              "coords": { "r1": 0.3, "r2": 0.8, "x1": 0.5, "y1": 0.5, "x2": 0.5, "y2": 0.5 },
+              "colorStops": [
+                { "offset": 0, "color": "rgba(0, 0, 0, 0)" },
+                { "offset": 1, "color": "rgba(0, 0, 0, 0.6)" }
+              ]
+            }
+          }
+        },
+        {
+          "id": "overlay-light",
+          "name": "Overlay Clair",
+          "icon": "overlay",
+          "type": "rect",
+          "props": {
+            "width": 1,
+            "height": 1,
+            "fill": "rgba(255, 255, 255, 0.3)"
+          }
+        }
+      ]
+    },
+    "separators": {
+      "name": "Separateurs",
+      "items": [
+        {
+          "id": "separator-line",
+          "name": "Ligne Simple",
+          "icon": "line",
+          "type": "rect",
+          "props": {
+            "width": 0.4,
+            "height": 0.004,
+            "fill": "#1b1b1f"
+          }
+        },
+        {
+          "id": "separator-gradient",
+          "name": "Ligne Degradee",
+          "icon": "line",
+          "type": "rect",
+          "props": {
+            "width": 0.4,
+            "height": 0.004,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 0 },
+              "colorStops": [
+                { "offset": 0, "color": "rgba(27, 27, 31, 0)" },
+                { "offset": 0.5, "color": "rgba(27, 27, 31, 1)" },
+                { "offset": 1, "color": "rgba(27, 27, 31, 0)" }
+              ]
+            }
+          }
+        },
+        {
+          "id": "separator-gold",
+          "name": "Ligne Doree",
+          "icon": "line",
+          "type": "rect",
+          "props": {
+            "width": 0.4,
+            "height": 0.004,
+            "gradient": {
+              "type": "linear",
+              "coords": { "x1": 0, "y1": 0, "x2": 1, "y2": 0 },
+              "colorStops": [
+                { "offset": 0, "color": "#c8aa6e" },
+                { "offset": 0.5, "color": "#f4d9a0" },
+                { "offset": 1, "color": "#c8aa6e" }
+              ]
+            }
+          }
+        },
+        {
+          "id": "separator-thick",
+          "name": "Ligne Epaisse",
+          "icon": "line",
+          "type": "rect",
+          "props": {
+            "width": 0.15,
+            "height": 0.008,
+            "fill": "#f4b860",
+            "rx": 4,
+            "ry": 4
+          }
+        },
+        {
+          "id": "separator-dots",
+          "name": "Points",
+          "icon": "dots",
+          "type": "rect",
+          "props": {
+            "width": 0.08,
+            "height": 0.008,
+            "fill": "#1b1b1f",
+            "rx": 4,
+            "ry": 4
+          }
+        }
+      ]
+    }
+  }
+}
